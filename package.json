@@ -42,7 +42,7 @@
       "import": "./dist/esm/index.js",
       "require": "./dist/cjs/index.js"
     },
-    "./types": "./types/lib/types.d.ts"
+    "./types": "./types/lib/mock-process-env.d.ts"
   },
   "repository": {
     "type": "git",

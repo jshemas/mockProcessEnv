@@ -95,6 +95,15 @@ restore()
 
 Environment variable values must be strings or `undefined`.
 
+The exported types are also available through the package's `types` subpath:
+
+```ts
+import type {
+  EnvironmentChanges,
+  MockEnvOptions,
+} from 'mock-process-env/types'
+```
+
 ## Support
 
 If `mock-process-env` helps your project, please consider
